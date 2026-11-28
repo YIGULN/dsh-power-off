@@ -1,0 +1,5 @@
+# dsh-power-off bundle patch: insert the plugin row over the profile root.
+# The `name` resolves through the profile's node_modules after install.
+- insert:
+    - id: dsh-power-off
+      name: 'dsh-power-off'

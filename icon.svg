@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- userSpaceOnUse: a purely vertical line has a zero-width bbox, which would
+         collapse an objectBoundingBox gradient and make the stem invisible. -->
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <!-- power symbol only: no rounded-square frame, no background fill, no glow -->
+  <g fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 30v34"/>
+    <path d="M44.5 43.5a34 34 0 1 0 39 0"/>
+  </g>
+</svg>

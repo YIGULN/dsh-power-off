@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "电源 · 任务完成自动关机",
+    "description": "输入栏工具栏的电源按钮：激活后任务完成自动关机，带倒计时与一键取消。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

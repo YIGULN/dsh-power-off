@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Power · Auto-shutdown when task completes",
+    "description": "A power button in the composer toolbar: arm it, and the machine shuts down when the task finishes, with a cancellable countdown.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,8 +1,18 @@
 # dsh-power-off
 
-在 DSH 会话输入栏工具栏「AI 控制电脑」右侧新增一个**电源图标按钮**：激活后持续监听当前会话的任务进度，任务完成时自动关闭电脑，带倒计时与一键取消。
+在 DSH 会话输入栏工具栏「AI 控制电脑」右侧新增一个**电源图标按钮**：激活后持续监听当前会话的任务进度，任务全部完成时自动关闭电脑，带倒计时与一键取消。
 
 ## 安装
+
+**从插件市场安装（推荐）**：DSH → 插件 → 发现，搜索 `dsh-power-off`，点安装。
+
+**命令行从 GitHub 安装**：
+
+```
+dsh plugin add github:YIGULN/dsh-power-off
+```
+
+**本地目录安装**：
 
 ```
 plugin_manager install_bundle  target=<本包目录的绝对路径>
@@ -13,7 +23,7 @@ plugin_manager install_bundle  target=<本包目录的绝对路径>
 ## 用法
 
 1. 点电源按钮 → 图标点亮为**绿色**（已激活）。
-2. 插件持续监听当前会话的任务进度；任务完成（所有会话回到空闲）后，开始倒计时并执行 `shutdown /s /t <sec>`。
+2. 插件持续监听当前会话的任务进度；任务全部完成（所有会话回到空闲）后，开始倒计时并执行 `shutdown /s /t <sec>`。
 3. 倒计时内或任务完成前**再次点击** → 取消自动关机，图标恢复为未激活，关机绝不触发。
 
 ## 状态
@@ -50,4 +60,5 @@ plugin_manager install_bundle  target=<本包目录的绝对路径>
 - `client.js` — client 半：`conversation.input.left` slot 注入电源按钮，轮询 host 状态
 - `cordis.patch.yml` — bundle 补丁（向 profile 插入插件行）
 - `locale/{en,zh}.json` — 插件详情页元数据
+- `docs/DETAIL.md`、`docs/DETAIL.zh.md` — 插件市场详情文档
 - `icon.svg` — 插件图标
